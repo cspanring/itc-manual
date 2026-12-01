@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-01T02:10:00.072Z",
+        "reason": "Claude triage: rendered sizes are h1 34px, h2 25.5px, h3 19.89px, body 17px (steps 1.33, 1.28, 1.17), headings bold; not flat at every step"
+      }
+    ]
+  }
+}
